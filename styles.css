@@ -1,0 +1,117 @@
+/* General Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-image: url('images/background.png');
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* App Container */
+#app {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    width: 100%;
+    max-width: 600px;
+}
+
+/* Hidden Class (for hiding screens) */
+.hidden {
+    display: none;
+}
+
+/* Button Styling */
+button {
+    margin: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+/* Input and Select Styling */
+input, select, textarea {
+    margin: 10px;
+    padding: 10px;
+    width: 80%;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+select[multiple] {
+    height: 100px;
+}
+
+textarea {
+    height: 100px;
+}
+
+/* Token Display */
+#tokenDisplay {
+    margin-top: 20px;
+    font-size: 18px;
+    white-space: pre-line;
+    background-color: #f4f4f4;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* Headings Styling */
+h1, h2 {
+    font-size: 24px;
+    color: #333;
+}
+
+h2 {
+    margin-top: 20px;
+}
+
+/* Password Input Styling */
+input[type="password"] {
+    width: 80%;
+}
+
+input[type="text"], input[type="password"], select, textarea {
+    font-size: 16px;
+}
+
+input[type="password"] {
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+/* Button Focus and Active States */
+button:focus {
+    outline: none;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+#ownerPassword {
+    margin-top: 20px;
+}
+
+/* User Rank Highlight */
+#ownerDisplay .highlight {
+    background-color: #f0e68c;
+    padding: 5px;
+    border-radius: 5px;
+}
+

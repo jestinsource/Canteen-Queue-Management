@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Canteen Queue System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>  
+<body>
+    <div id="app">
+        <!-- Primary Screen -->
+        <div id="primary-screen">
+            <h1>Smart Canteen Queue System</h1>
+            <button id="userBtn">User</button>
+            <button id="ownerBtn">Owner</button>
+        </div>
+
+        <!-- User Screen -->
+        <div id="user-screen" class="hidden">
+            <h2>Booking Page</h2>
+            <input type="text" id="userName" placeholder="Your Name">
+            <input type="text" id="registrationNumber" placeholder="Registration Number">
+            <select id="itemSelect" multiple>
+                <option value="Biryani [65]">Biryani [65]</option>
+                <option value="Veg Biryani [30]">Veg Biryani [30]</option>
+                <option value="Rice [25]">Rice [25]</option>
+            </select>
+            <select id="paymentSelect">
+                <option value="Cash">Cash</option>
+                <option value="UPI">UPI</option>
+                <option value="Card">Card</option>
+            </select>
+            <button id="getTokenBtn">Get Token</button>
+            <button id="printTokenBtn">Print Token</button>
+            <button id="backToPrimaryFromUser">Back</button>
+            <div id="tokenDisplay"></div>
+            <textarea id="feedback" placeholder="Optional: Provide your feedback about the app"></textarea>
+            <button id="submitFeedbackBtn">Submit Feedback</button>
+        </div>
+
+        <!-- Owner Screen -->
+        <div id="owner-screen" class="hidden">
+            <h2>Owner Panel</h2>
+            <input type="password" id="ownerPassword" placeholder="Enter Password">
+            <button id="verifyPasswordBtn">Verify</button>
+            <button id="viewTokenIncomeBtn">View Token and Income</button>
+            <button id="clearQueueBtn">Clear Queue</button>
+            <button id="printQueueBtn">Print Today's Queue</button>
+            <button id="backToPrimaryFromOwner">Back</button>
+            <div id="ownerDisplay"></div>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
